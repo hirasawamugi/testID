@@ -1,0 +1,7 @@
+{
+  "name": "testid",
+  "compatibility_date": "2026-12-29",
+  "assets": {
+    "directory": "./dist"
+  }
+}
